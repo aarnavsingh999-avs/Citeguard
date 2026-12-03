@@ -64,7 +64,7 @@ def create_end_card(output_path, width=1920, height=1080):
     draw.text(((width - (bbox[2] - bbox[0])) // 2, 25), header_title, font=title_font, fill=(255, 255, 255))
     
     # Subtitle / Metadata Tagline
-    meta_text = "Team ID: T14  |  Team: CiteGuard AI  |  Batch: B13-24  |  Developer: Aarnav Singh (S24CSEU1498)"
+    meta_text = "Team: CiteGuard AI  |  Batch: 33  |  Developer: Aarnav Singh (S24CSEU1498)  |  SCSE4041 Milestone 2"
     bbox_meta = draw.textbbox((0, 0), meta_text, font=meta_font)
     draw.text(((width - (bbox_meta[2] - bbox_meta[0])) // 2, 130), meta_text, font=meta_font, fill=(148, 163, 184))
     

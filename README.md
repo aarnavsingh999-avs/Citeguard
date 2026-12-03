@@ -16,9 +16,8 @@
 | :--- | :--- |
 | **Course Code & Title** | `SCSE4041 Mini Project — Milestone 2` |
 | **Project Title** | `Campus Helpdesk Assistant` |
-| **Team ID** | `[TEAM_ID]` (e.g., `T14`) |
 | **Team Name** | `CiteGuard AI` |
-| **Batch** | `[YOUR_BATCH]` (e.g., `B13-24`) |
+| **Batch** | `33` |
 | **Faculty Supervisor** | `[YOUR_FACULTY_NAME]` |
 | **Solo Developer** | **`Aarnav Singh`** (`S24CSEU1498`) |
 | **Developer Contribution** | **100% Contribution** — End-to-End Architecture, Policy Dataset Curation, RAG Pipeline, Prompt Engineering (`v1`–`v3` & `final`), Evaluation Test Suite, Streamlit UI, & PDF Generation |
@@ -62,8 +61,9 @@ campus-helpdesk-assistant/
 └── docs/
     ├── architecture_diagram.png       # Generated via matplotlib
     ├── CiteGuardAI_TechnicalReport.pdf # Comprehensive technical report
-    ├── M2_[TEAM_ID]_CampusHelpdeskAssistant.pdf # Milestone 2 submission document
-    ├── M2_T14_CampusHelpdeskAssistant.pdf       # Instantiated Milestone 2 submission PDF
+    ├── M2_Batch33_CampusHelpdeskAssistant.pdf # Milestone 2 submission document
+    ├── PROJECT Prompt & Results Log.pdf # 16-case evaluation & prompt ablation log
+    ├── PROJECT_Python_Script_Repository_Excel_CSV_Files.zip # Full code, CSV, Excel & repo link
     └── CiteGuardAI_DemoReel.mp4       # 118-second Rubric-Compliant HD Video Demo Reel
 ```
 
@@ -177,7 +177,7 @@ python code/generate_pdfs.py
 
 1. **`docs/CiteGuardAI_TechnicalReport.pdf`**  
    Rigorous academic technical report covering mathematical retrieval formulation, policy dataset curation, prompt ablation analysis, empirical evaluation metrics, and system limitations.
-2. **`docs/M2_[TEAM_ID]_CampusHelpdeskAssistant.pdf`**  
+2. **`docs/M2_Batch33_CampusHelpdeskAssistant.pdf`**  
    Official SCSE4041 Milestone 2 Submission Document, adhering to university submission guidelines with cover page, deliverables checklist, architecture diagram, prompt engineering tables, and 100% solo developer declaration.
 3. **`docs/architecture_diagram.png`**  
    High-resolution architecture diagram generated via matplotlib.

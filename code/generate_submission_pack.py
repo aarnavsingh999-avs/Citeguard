@@ -13,7 +13,7 @@ Generates the two required team submission artifacts:
    - Styled multi-sheet Excel workbook (CiteGuardAI_Prompt_and_Results_Log.xlsx)
 
 Developer: Aarnav Singh (S24CSEU1498) - 100% Contribution
-Team ID: T14 | Team Name: CiteGuard AI | Batch: B13-24
+Team Name: CiteGuard AI | Batch: 33
 """
 
 import csv
@@ -123,7 +123,7 @@ class NumberedCanvas(canvas.Canvas):
         self.setStrokeColor(colors.HexColor("#CBD5E1"))
         self.setLineWidth(0.5)
         self.line(54, 45, letter[0] - 54, 45)
-        self.drawString(54, 32, "Team ID: T14 | Team Name: CiteGuard AI | Solo Developer: Aarnav Singh (S24CSEU1498)")
+        self.drawString(54, 32, "Team Name: CiteGuard AI | Batch: 33 | Solo Developer: Aarnav Singh (S24CSEU1498)")
         self.drawRightString(letter[0] - 54, 32, f"Page {self._pageNumber} of {page_count}")
         self.restoreState()
 
@@ -352,9 +352,9 @@ def export_csv_and_excel(prompt_catalog, eval_rows, ablation_rows, summary):
     ws_sum.row_dimensions[1].height = 28
 
     meta_rows = [
-        ["Course", "SCSE4041 Mini Project — Milestone 2", "Team ID", "T14"],
+        ["Course", "SCSE4041 Mini Project — Milestone 2", "Batch", "33"],
         ["Project Title", "Campus Helpdesk Assistant", "Team Name", "CiteGuard AI"],
-        ["Solo Developer", "Aarnav Singh (S24CSEU1498)", "Batch", "B13-24"],
+        ["Solo Developer", "Aarnav Singh (S24CSEU1498)", "Contribution", "100% (End-to-End)"],
         ["GitHub Repository", REPO_URL, "Execution Timestamp", summary["executed_at"]],
     ]
     for r_i, mr in enumerate(meta_rows, start=3):
@@ -470,8 +470,8 @@ def build_prompt_results_log_pdf(output_path: Path, prompt_catalog, eval_rows, a
     story.append(Paragraph("CiteGuard AI — Campus Helpdesk Assistant (SCSE4041 Mini Project: Milestone 2)", styles["subtitle"]))
 
     meta_table_data = [
-        [Paragraph("<b>Team ID:</b> T14", styles["tb"]), Paragraph("<b>Team Name:</b> CiteGuard AI", styles["tb"])],
-        [Paragraph("<b>Project Title:</b> Campus Helpdesk Assistant", styles["tb"]), Paragraph("<b>Batch:</b> B13-24", styles["tb"])],
+        [Paragraph("<b>Team Name:</b> CiteGuard AI", styles["tb"]), Paragraph("<b>Batch:</b> 33", styles["tb"])],
+        [Paragraph("<b>Project Title:</b> Campus Helpdesk Assistant", styles["tb"]), Paragraph("<b>Course:</b> SCSE4041 Mini Project", styles["tb"])],
         [Paragraph("<b>Solo Developer:</b> Aarnav Singh (S24CSEU1498)", styles["tb"]), Paragraph("<b>Contribution:</b> 100% (End-to-End)", styles["tb"])],
         [Paragraph(f"<b>GitHub Repo:</b> {REPO_URL}", styles["tb"]), Paragraph(f"<b>Log Generated:</b> {summary['executed_at']}", styles["tb"])],
     ]
@@ -662,9 +662,8 @@ def build_submission_zip(zip_path: Path):
         "==========================================================================\n"
         f"GitHub Repository URL : {REPO_URL}\n"
         "Branch                : main\n"
-        "Team ID               : T14\n"
         "Team Name             : CiteGuard AI\n"
-        "Batch                 : B13-24\n"
+        "Batch                 : 33\n"
         "Solo Developer        : Aarnav Singh (S24CSEU1498) — 100% Contribution\n\n"
         "Quickstart Commands:\n"
         "1. pip install -r requirements.txt\n"
@@ -693,7 +692,7 @@ def build_submission_zip(zip_path: Path):
     doc_files = [
         "docs/architecture_diagram.png",
         "docs/CiteGuardAI_TechnicalReport.pdf",
-        "docs/M2_T14_CampusHelpdeskAssistant.pdf",
+        "docs/M2_Batch33_CampusHelpdeskAssistant.pdf",
         "docs/PROJECT Prompt & Results Log.pdf",
     ]
 

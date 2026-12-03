@@ -2,9 +2,8 @@ CiteGuard AI — Campus Helpdesk Assistant (SCSE4041 Mini Project — Milestone 
 ==========================================================================
 GitHub Repository URL : https://github.com/aarnavsingh999-avs/Citeguard
 Branch                : main
-Team ID               : T14
 Team Name             : CiteGuard AI
-Batch                 : B13-24
+Batch                 : 33
 Solo Developer        : Aarnav Singh (S24CSEU1498) — 100% Contribution
 
 Quickstart Commands:

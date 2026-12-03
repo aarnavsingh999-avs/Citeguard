@@ -3,7 +3,7 @@ CiteGuard AI - Programmatic PDF Generation Suite
 ================================================
 Generates both Milestone 2 Submission PDFs using ReportLab:
 1. docs/CiteGuardAI_TechnicalReport.pdf
-2. docs/M2_[TEAM_ID]_CampusHelpdeskAssistant.pdf (and M2_T14_CampusHelpdeskAssistant.pdf)
+2. docs/M2_Batch33_CampusHelpdeskAssistant.pdf
 
 Developer: Aarnav Singh (S24CSEU1498) - 100% Contribution
 Project: Campus Helpdesk Assistant (Milestone 2)
@@ -57,7 +57,7 @@ class NumberedCanvas(canvas.Canvas):
             
             # Footer
             self.line(54, 45, letter[0] - 54, 45)
-            self.drawString(54, 32, "Team ID: [TEAM_ID] (T14) | Solo Developer: Aarnav Singh (S24CSEU1498)")
+            self.drawString(54, 32, "Team Name: CiteGuard AI | Batch: 33 | Solo Developer: Aarnav Singh (S24CSEU1498)")
             page_text = f"Page {self._pageNumber} of {page_count}"
             self.drawRightString(letter[0] - 54, 32, page_text)
         else:
@@ -207,15 +207,15 @@ def build_metadata_box(styles, is_milestone=False):
         ],
         [
             Paragraph("<b>Project Title:</b> Campus Helpdesk Assistant", styles["tb"]),
-            Paragraph("<b>Team ID:</b> [TEAM_ID] (T14)", styles["tb"])
+            Paragraph("<b>Team Name:</b> CiteGuard AI", styles["tb"])
         ],
         [
-            Paragraph("<b>Team Name:</b> CiteGuard AI", styles["tb"]),
-            Paragraph("<b>Batch:</b> [YOUR_BATCH] (B13-24)", styles["tb"])
+            Paragraph("<b>Batch:</b> 33", styles["tb"]),
+            Paragraph("<b>Contribution:</b> 100% (Solo Developer)", styles["tb"])
         ],
         [
             Paragraph("<b>Faculty Supervisor:</b> [YOUR_FACULTY_NAME]", styles["tb"]),
-            Paragraph("<b>Developer (Solo):</b> Aarnav Singh (S24CSEU1498) — 100% Contribution", styles["tb"])
+            Paragraph("<b>Developer (Solo):</b> Aarnav Singh (S24CSEU1498)", styles["tb"])
         ]
     ]
     t = Table(t_data, colWidths=[240, 264])
@@ -563,8 +563,7 @@ def main():
         draw_architecture_diagram()
 
     tech_report_path = docs_dir / "CiteGuardAI_TechnicalReport.pdf"
-    milestone_pdf_literal = docs_dir / "M2_[TEAM_ID]_CampusHelpdeskAssistant.pdf"
-    milestone_pdf_t14 = docs_dir / "M2_T14_CampusHelpdeskAssistant.pdf"
+    milestone_pdf_batch33 = docs_dir / "M2_Batch33_CampusHelpdeskAssistant.pdf"
 
     print("=" * 80)
     print("Building Milestone 2 Submission PDFs using ReportLab...")
@@ -573,15 +572,13 @@ def main():
     # 1. Technical Report
     build_technical_report_pdf(tech_report_path, image_path)
 
-    # 2. Milestone 2 Report (both literal [TEAM_ID] and instantiated T14)
-    build_milestone2_submission_pdf(milestone_pdf_literal, image_path)
-    build_milestone2_submission_pdf(milestone_pdf_t14, image_path)
+    # 2. Milestone 2 Report (Batch 33)
+    build_milestone2_submission_pdf(milestone_pdf_batch33, image_path)
 
     print("=" * 80)
     print("All Milestone 2 PDFs successfully created in docs/")
     print(f"1. {tech_report_path}")
-    print(f"2. {milestone_pdf_literal}")
-    print(f"3. {milestone_pdf_t14}")
+    print(f"2. {milestone_pdf_batch33}")
     print("=" * 80)
 
 if __name__ == "__main__":

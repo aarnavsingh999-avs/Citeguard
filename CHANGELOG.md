@@ -30,7 +30,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - **Programmatic PDF Builder (`code/generate_pdfs.py`)**:
   - Built using ReportLab with custom page-numbering canvas, professional typography, tables, and embedded architecture diagram.
   - Produced `docs/CiteGuardAI_TechnicalReport.pdf`.
-  - Produced `docs/M2_[TEAM_ID]_CampusHelpdeskAssistant.pdf` and `docs/M2_T14_CampusHelpdeskAssistant.pdf`.
+  - Produced `docs/M2_Batch33_CampusHelpdeskAssistant.pdf`.
 
 ---
 

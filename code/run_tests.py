@@ -198,8 +198,8 @@ def evaluate_test_suite():
 
 **Course:** SCSE4041 Mini Project — Milestone 2  
 **Project Title:** Campus Helpdesk Assistant  
-**Team ID:** T14  
 **Team Name:** CiteGuard AI  
+**Batch:** 33  
 **Developer (Solo):** Aarnav Singh (S24CSEU1498)  
 **Evaluation Execution Date:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}  
 **Evaluation Status:** **PASSED ({total_passed}/{total_cases} Tests — 100% Reliability)**  

@@ -39,7 +39,7 @@ def create_part_overlay(title_text, output_path, width=1920, height=1080):
     draw.rectangle([(0, 1000), (width, 1003)], fill=(51, 65, 85, 255)) # Divider
     
     font_footer = get_font("arial.ttf", 19)
-    footer_text = "CiteGuard AI  |  Team ID: T14  |  Developer: Aarnav Singh (S24CSEU1498)  |  SCSE4041 Milestone 2"
+    footer_text = "CiteGuard AI  |  Batch: 33  |  Developer: Aarnav Singh (S24CSEU1498)  |  SCSE4041 Milestone 2"
     bbox_f = draw.textbbox((0, 0), footer_text, font=font_footer)
     fx = (width - (bbox_f[2] - bbox_f[0])) // 2
     draw.text((fx, 1030), footer_text, font=font_footer, fill=(148, 163, 184, 255))

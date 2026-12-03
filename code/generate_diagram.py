@@ -31,7 +31,7 @@ def draw_architecture_diagram():
     # Title Banner
     ax.text(50, 96, "CiteGuard AI — Campus Helpdesk Assistant Architecture", 
             fontsize=20, fontweight="bold", color="#F8FAFC", ha="center", va="center", fontfamily="sans-serif")
-    ax.text(50, 92.5, "SCSE4041 Milestone 2 | Solo Developer: Aarnav Singh (S24CSEU1498) | Team: CiteGuard AI (T14)", 
+    ax.text(50, 92.5, "SCSE4041 Milestone 2 | Solo Developer: Aarnav Singh (S24CSEU1498) | Team: CiteGuard AI | Batch: 33", 
             fontsize=11, color="#94A3B8", ha="center", va="center", fontfamily="sans-serif")
 
     # Layer Color Palette

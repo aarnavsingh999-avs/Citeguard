@@ -5,7 +5,7 @@ Interactive Streamlit Web Application
 Milestone 2 Deliverable for SCSE4041 Mini Project
 
 Developer: Aarnav Singh (S24CSEU1498) - 100% Contribution
-Team ID: [TEAM_ID] (T14) | Team Name: CiteGuard AI
+Team Name: CiteGuard AI | Batch: 33
 """
 
 import sys
@@ -82,7 +82,8 @@ with st.sidebar:
     st.image(str(repo_root / "docs" / "architecture_diagram.png") if (repo_root / "docs" / "architecture_diagram.png").exists() else "https://via.placeholder.com/300x150?text=CiteGuard+AI", use_container_width=True)
     st.markdown("### **CiteGuard AI — Helpdesk**")
     st.markdown("**Course:** SCSE4041 Mini Project (Milestone 2)")
-    st.markdown("**Team ID:** T14")
+    st.markdown("**Team Name:** CiteGuard AI")
+    st.markdown("**Batch:** 33")
     st.markdown("**Developer:** Aarnav Singh (`S24CSEU1498`)")
     st.markdown("**Contribution:** 100% Solo Development")
     
