@@ -377,8 +377,12 @@ class CampusHelpdeskRAG:
                 continue
             if len(clean_line) < 25:
                 continue
-            # Split by period if multi-sentence
-            sentences = [s.strip() for s in clean_line.split(". ") if len(s.strip()) > 15]
+            # Split by sentence-ending period while preserving abbreviations like Rs., Dr., No., e.g.
+            sentences = [
+                s.strip()
+                for s in re.split(r"(?<!\bRs)(?<!\bDr)(?<!\bMr)(?<!\bMs)(?<!\bProf)(?<!\bNo)(?<!\be\.g)(?<!\bi\.e)(?<!\betc)\.\s+", clean_line)
+                if len(s.strip()) > 15
+            ]
             candidates.extend(sentences if sentences else [clean_line])
 
         if not candidates:
