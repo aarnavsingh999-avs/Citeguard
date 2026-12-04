@@ -691,6 +691,7 @@ def build_submission_zip(zip_path: Path):
     ]
     doc_files = [
         "docs/architecture_diagram.png",
+        "docs/CiteGuardAI_Project_Report.pdf",
         "docs/CiteGuardAI_TechnicalReport.pdf",
         "docs/M2_Batch33_CampusHelpdeskAssistant.pdf",
         "docs/PROJECT Prompt & Results Log.pdf",

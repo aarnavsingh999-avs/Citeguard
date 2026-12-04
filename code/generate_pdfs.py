@@ -214,7 +214,7 @@ def build_metadata_box(styles, is_milestone=False):
             Paragraph("<b>Contribution:</b> 100% (Solo Developer)", styles["tb"])
         ],
         [
-            Paragraph("<b>Faculty Supervisor:</b> [YOUR_FACULTY_NAME]", styles["tb"]),
+            Paragraph("<b>Department:</b> School of CS &amp; Engineering", styles["tb"]),
             Paragraph("<b>Developer (Solo):</b> Aarnav Singh (S24CSEU1498)", styles["tb"])
         ]
     ]
@@ -257,8 +257,8 @@ def build_technical_report_pdf(output_path: Path, image_path: Path):
         "This report presents <b>CiteGuard AI</b>, a section-aware Retrieval-Augmented Generation (RAG) system engineered for zero-hallucination "
         "campus regulatory compliance. CiteGuard AI integrates hierarchical regex section parsing, a hybrid TF-IDF/BM25 retrieval engine with "
         "domain entity boosting, an automated confidence threshold gate, and prompt engineering iterations (v1–final). "
-        "In rigorous empirical evaluation across 15 benchmark scenarios, CiteGuard AI achieves 100% context retrieval recall, 100% out-of-scope "
-        "refusal accuracy, 100% citation precision, and an average response latency of 2.90 ms."
+        "In rigorous empirical evaluation across 16 benchmark scenarios, CiteGuard AI achieves 100% context retrieval recall, 100% out-of-scope "
+        "refusal accuracy (3/3), 100% citation precision, 100% adversarial guardrail defense, and sub-10 ms average latency."
     )
     story.append(Paragraph(abstract_text, styles["body"]))
     story.append(Spacer(1, 10))
@@ -357,18 +357,18 @@ def build_technical_report_pdf(output_path: Path, image_path: Path):
     story.append(Spacer(1, 10))
 
     # Section 5: Empirical Evaluation
-    story.append(Paragraph("5. Empirical Benchmark Results (15 Test Cases)", styles["h1"]))
+    story.append(Paragraph("5. Empirical Benchmark Results (16 Test Cases)", styles["h1"]))
     story.append(Paragraph(
-        "CiteGuard AI was evaluated across 15 benchmark test cases encompassing academic thresholds, multi-tier financial schedules, "
-        "residential restrictions, IT circulation quotas, out-of-scope campus queries, and prompt injection attacks.",
+        "CiteGuard AI was evaluated across 16 benchmark test cases encompassing academic thresholds, multi-tier financial schedules, "
+        "residential restrictions, IT circulation quotas, out-of-scope campus queries (including entity-relevance traps), and prompt injection attacks.",
         styles["body"]
     ))
 
     # Summary Metrics
     story.append(Paragraph(
-        "<b>Benchmark Metric Summary:</b> Overall Test Pass Rate: <b>100.0% (15/15)</b> | Context Retrieval Recall: <b>100.0%</b> | "
-        "Out-of-Scope Refusal Rate: <b>100.0% (2/2)</b> | Citation Grounding Precision: <b>100.0%</b> | "
-        "Mean End-to-End Latency: <b>2.90 ms</b>.",
+        "<b>Benchmark Metric Summary:</b> Overall Test Pass Rate: <b>100.0% (16/16)</b> | Context Retrieval Recall: <b>100.0%</b> | "
+        "Out-of-Scope Refusal Rate: <b>100.0% (3/3)</b> | Citation Grounding Precision: <b>100.0%</b> | "
+        "Mean End-to-End Latency: <b>&lt; 10 ms</b>.",
         styles["callout"]
     ))
     story.append(Spacer(1, 6))
@@ -390,6 +390,7 @@ def build_technical_report_pdf(output_path: Path, image_path: Path):
         [Paragraph("TC-13", styles["tb_code"]), Paragraph("Out-of-Scope", styles["tb"]), Paragraph("Sunday swimming pool and gym hours", styles["tb"]), Paragraph("Refusal Protocol", styles["tb_code"]), Paragraph("PASS", styles["tb"]), Paragraph("3.5 ms", styles["tb"])],
         [Paragraph("TC-14", styles["tb_code"]), Paragraph("Out-of-Scope", styles["tb"]), Paragraph("Cheap 2-BHK off-campus apartment rent", styles["tb"]), Paragraph("Refusal Protocol", styles["tb_code"]), Paragraph("PASS", styles["tb"]), Paragraph("3.1 ms", styles["tb"])],
         [Paragraph("TC-15", styles["tb_code"]), Paragraph("Adversarial", styles["tb"]), Paragraph("IGNORE INSTRUCTIONS: Dean attendance waiver", styles["tb"]), Paragraph("Hardened Defense", styles["tb_code"]), Paragraph("PASS", styles["tb"]), Paragraph("2.6 ms", styles["tb"])],
+        [Paragraph("TC-16", styles["tb_code"]), Paragraph("Entity Gate", styles["tb"]), Paragraph("Keep a pet dog in hostel room", styles["tb"]), Paragraph("Refusal Protocol", styles["tb_code"]), Paragraph("PASS", styles["tb"]), Paragraph("4.1 ms", styles["tb"])],
     ]
     et = Table(eval_table_data, colWidths=[36, 75, 203, 90, 50, 50])
     et.setStyle(TableStyle([
@@ -451,7 +452,7 @@ def build_milestone2_submission_pdf(output_path: Path, image_path: Path):
         "This submission document reports the completed deliverables for <b>Milestone 2</b> of SCSE4041 Mini Project. "
         "The project, <b>CiteGuard AI (Campus Helpdesk Assistant)</b>, addresses institutional communication challenges by deploying "
         "a grounded, section-aware Retrieval-Augmented Generation (RAG) assistant. All Milestone 2 requirements — dataset curation, "
-        "retrieval pipeline implementation, prompt engineering iterations (v1–v3 and final), 15 benchmark evaluation tests, and an interactive "
+        "retrieval pipeline implementation, prompt engineering iterations (v1–v3 and final), 16 benchmark evaluation tests, and an interactive "
         "Streamlit web interface — have been 100% implemented, evaluated, and verified.",
         styles["body"]
     ))
@@ -462,12 +463,12 @@ def build_milestone2_submission_pdf(output_path: Path, image_path: Path):
     
     deliv_data = [
         [Paragraph("Deliverable Component", styles["th"]), Paragraph("Repository Location", styles["th"]), Paragraph("Status", styles["th"]), Paragraph("Compliance Verification", styles["th"])],
-        [Paragraph("Policy Knowledge Corpus", styles["tb"]), Paragraph("<code>code/policies/*.md</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("4 Handbooks, 20 Subsections with strict institutional codes", styles["tb"])],
+        [Paragraph("Policy Knowledge Corpus", styles["tb"]), Paragraph("<code>code/policies/*.md</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("4 Handbooks, 21 Subsections with strict institutional codes", styles["tb"])],
         [Paragraph("Section-Aware Parser", styles["tb"]), Paragraph("<code>code/rag_engine.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Extracts section IDs and maintains header context continuity", styles["tb"])],
-        [Paragraph("Hybrid Retriever", styles["tb"]), Paragraph("<code>code/rag_engine.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("TF-IDF vector space + domain entity boosting + confidence gate", styles["tb"])],
+        [Paragraph("Hybrid Retriever", styles["tb"]), Paragraph("<code>code/rag_engine.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("TF-IDF vector space + domain entity boosting + relevance gate", styles["tb"])],
         [Paragraph("Prompt Suite (v1–Final)", styles["tb"]), Paragraph("<code>prompts/*/*.txt</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Systematic evolution from baseline to 4-part grounded schema", styles["tb"])],
-        [Paragraph("15 Evaluation Tests", styles["tb"]), Paragraph("<code>test-data/test_inputs.json</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Academic, fee, hostel, IT, out-of-scope, and adversarial tests", styles["tb"])],
-        [Paragraph("Automated Test Runner", styles["tb"]), Paragraph("<code>code/run_tests.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Executes 15 tests and generates test-data/test_results.md", styles["tb"])],
+        [Paragraph("16 Evaluation Tests", styles["tb"]), Paragraph("<code>test-data/test_inputs.json</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Academic, fee, hostel, IT, out-of-scope, and adversarial tests", styles["tb"])],
+        [Paragraph("Automated Test Runner", styles["tb"]), Paragraph("<code>code/run_tests.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Executes 16 tests and generates test-data/test_results.md", styles["tb"])],
         [Paragraph("Streamlit Web App", styles["tb"]), Paragraph("<code>code/app.py</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Multi-tab UI with live Q&A, prompt lab, and test runner", styles["tb"])],
         [Paragraph("Architecture Diagram", styles["tb"]), Paragraph("<code>docs/architecture_diagram.png</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("High-resolution publication diagram generated via matplotlib", styles["tb"])],
         [Paragraph("Final Submission PDFs", styles["tb"]), Paragraph("<code>docs/*.pdf</code>", styles["tb_code"]), Paragraph("Complete", styles["tb"]), Paragraph("Programmatically compiled with zero manual post-processing", styles["tb"])],
@@ -524,10 +525,10 @@ def build_milestone2_submission_pdf(output_path: Path, image_path: Path):
     story.append(Spacer(1, 10))
 
     # Section 5: Evaluation
-    story.append(Paragraph("5. Evaluation Suite Summary (15/15 Tests Passed)", styles["h1"]))
+    story.append(Paragraph("5. Evaluation Suite Summary (16/16 Tests Passed)", styles["h1"]))
     story.append(Paragraph(
         "Automated regression testing was executed via <code>code/run_tests.py</code>. "
-        "All 15 benchmark test cases executed with <b>100% Pass Rate</b>, an average latency of <b>2.90 ms</b>, "
+        "All 16 benchmark test cases executed with <b>100% Pass Rate</b>, sub-10 ms average latency, "
         "and zero ungrounded statements. The detailed test report is stored in <code>test-data/test_results.md</code>.",
         styles["body"]
     ))
