@@ -293,7 +293,6 @@ def build_project_report_pdf(output_path: Path, arch_img: Path, metrics: dict, p
         [Paragraph("<b>Team Leader / Solo Member</b>", styles["tb_bold"]), Paragraph("Aarnav Singh (Enrollment No: S24CSEU1498)", styles["tb"])],
         [Paragraph("<b>Member Contribution</b>", styles["tb_bold"]), Paragraph("Aarnav Singh (S24CSEU1498) — End-to-End Architecture, Dataset, RAG, Prompts, UI &amp; Evaluation (100%)", styles["tb"])],
         [Paragraph("<b>GitHub Repository</b>", styles["tb_bold"]), Paragraph(REPO_URL, styles["tb"])],
-        [Paragraph("<b>Report Generated</b>", styles["tb_bold"]), Paragraph(metrics["generated_at"], styles["tb"])],
     ]
     cmt = Table(cover_meta, colWidths=[155, 349])
     cmt.setStyle(TableStyle([
